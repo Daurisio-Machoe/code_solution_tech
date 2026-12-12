@@ -1,7 +1,7 @@
 
 import { motion } from "framer-motion";
 
-import type { SkillBenefit } from "../data/skillsBenefits";
+import type { SkillBenefit } from "@/data/skillsBenefits";
 
 import {
   skillBenefitCardVariants,

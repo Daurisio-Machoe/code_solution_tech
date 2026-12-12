@@ -1,7 +1,7 @@
 
 import { motion } from "framer-motion";
 
-import type { Service } from "../data/services";
+import type { Service } from "@/data/services";
 
 import {
   serviceCardVariants,

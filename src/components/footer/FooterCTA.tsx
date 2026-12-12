@@ -1,6 +1,4 @@
 
-import BrandLogo from "@/components/layout/header/BrandLogo";
-
 const FooterBrand = () => {
   return (
     <div className="flex flex-col items-start">
